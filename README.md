@@ -1,10 +1,8 @@
 # unlock-ginkgo
 
 
-
-[![me.dexield.tech](https://img.shields.io/badge/me.dexield.tech-7289DA?style=for-the-badge\&logo=firefox\&logoColor=white)](https://me.dexield.tech)
-
-[![tools.dexield.tech](https://img.shields.io/badge/tools.dexield.tech-4DB6AC?style=for-the-badge\&logo=firefox\&logoColor=white)](https://tools.dexield.tech)
+[![me.dexield.tech](https://img.shields.io/badge/me.dexield.tech-7289DA?style=for-the-badge&logo=firefox&logoColor=white)](https://me.dexield.tech)
+[![tools.dexield.tech](https://img.shields.io/badge/tools.dexield.tech-4DB6AC?style=for-the-badge&logo=firefox&logoColor=white)](https://tools.dexield.tech)
 
 
 
