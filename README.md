@@ -12,7 +12,7 @@
 
 
 
-Заливает инженерные разделы (`devinfo`, `abl`, `xbl`) через `emmcdl`, потом срывает блокировку через `fastboot flashing unlock`.
+Заливает инженерные разделы (`devinfo`, `abl`, `xbl`) через `emmcdl + sahara server`, потом срывает блокировку через `fastboot flashing unlock`.
 
 
 
@@ -24,11 +24,5 @@
 
 
 
-\## Запуск
 
-
-
-```bat
-
-unlock.bat
 
